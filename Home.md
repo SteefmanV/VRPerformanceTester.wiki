@@ -13,5 +13,5 @@ The system is water-cooled by an NZXT Kraken X62 bu tall overclocking settings a
 
 **Relevance:**
 * Frontiers in Psychology (6 November 2018). From:
-https://www.frontiersin.org/articles/10.3389/fpsyg.2018.02086/full?fbclid=IwAR35XFsBW0V7oe5NVb7Oq_3nJl4xvWd3zijbNUNXXPMQNcSz6AxV7oj4KP0
+https://doi.org/10.3389/fpsyg.2018.02086
 ## Comparing 
