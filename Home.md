@@ -1,7 +1,7 @@
 # Virtual Reality Performance 
 ## Description
 
-Virtual Reality has been upcoming for the last few years and a lot of different VR-headsets have been released like the Oculus Rift, HTC Vive and the PlayStation VR. In the headset, there are 2 displays, one for each eye. This means that every object is rendered twice. To get a smoothly running game a lot of optimization is required. The oculus rift display refreshes at 90 frames per second. The high refresh rate is needed to prevent users from getting motion-sick (Eassa Kidwell, 27 April 2018). 
+Virtual Reality has been upcoming for the last few years and a lot of different VR-headsets have been released like the Oculus Rift, HTC Vive and the PlayStation VR. A VR-headset contains of two displays, one for each eye. This means that every object is rendered twice. To get a smoothly running game a lot of optimization is required. The oculus rift display refreshes at 90 frames per second. The high refresh rate is needed to prevent users from getting motion-sick (Eassa Kidwell, 27 April 2018). 
 
 
 A big factor in the performance of VR is the computer. For my test, I used the following setup:
