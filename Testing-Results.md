@@ -66,4 +66,4 @@ To get the most FPS in a scene it's important to find a balance between the numb
 
 ### Test results in table
 ![All test results in a table](https://user-images.githubusercontent.com/53154762/79424314-3d78d980-7fc0-11ea-929f-8253b8e5df44.PNG)
-The table above shows all the results of the 130 tests
+The table above shows all the results of the 130 tests that are used to generate the graphs and charts. 
