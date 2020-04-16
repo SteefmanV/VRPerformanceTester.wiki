@@ -54,7 +54,7 @@ The graph shows the 3 different categories and how their average frame rate goes
 ### Analysis
 It's really interesting to see that each graph has a breakpoint where the average FPS immediately goes down to ~43 FPS. This is caused by the Headsets that synchronize the refresh rate. When a frame takes longer than 11.1ms (90 fps) to process it skips 1 frame and then released the rendered frame in the next update. This makes the refresh rate switch to 45 FPS. If you profile (deep profiler) the performance in Unity the "XR.WaitForGPU" event is called every time it synchronizes the update rate.
 
-This synchronization is done one purpose, it makes the VR-experience more bearable for the user. When the FPS would scale down unevenly from 90FPS to for example 80FPS it would change the refresh rate, this can cause motion sickness. The FPS now goes down wrong 90FPS to 45FPS which is at the same speed, but at a different rate.
+This synchronization is done one purpose, it makes the VR-experience more bearable for the user. When the FPS would scale down unevenly from 90FPS to for example 80FPS it would change the refresh speed, this can cause motion sickness. The FPS now goes down wrong 90FPS to 45FPS which is at the same speed, but at a different rate.
 
 ### Graph zoomed in
 ![Test result 3 setups zoomed in](https://user-images.githubusercontent.com/53154762/79425766-79ad3980-7fc2-11ea-9134-eb51736d7685.png)
