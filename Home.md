@@ -8,7 +8,7 @@ The two biggest performance reducers of VR are:
 * The number of draw calls
 * The number of triangles in a scene
 
-The implementation of the Oculus integration is done by this [tutorial](https://developer.oculus.com/documentation/unity/unity-import/) and the implementation of SteamVR by [the documentation](https://valvesoftware.github.io/steamvr_unity_plugin/articles/intro.html)
+The implementation of the Oculus integration is done by [this tutorial](https://developer.oculus.com/documentation/unity/unity-import/) and the implementation of SteamVR by [the documentation](https://valvesoftware.github.io/steamvr_unity_plugin/articles/intro.html)
 
 ## Performing the tests
 To make the testing a lot easier and to get more reliable results the testing is automated. Inside the project, there's a Test Runner with a queue that runs multiple tests in a sequence and exports the test results to Excel sheets ([read more about the automated test process](https://github.com/SteefmanV/VRPerformanceTester/blob/master/README.md)). 
