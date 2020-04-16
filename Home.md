@@ -6,6 +6,7 @@ A big factor in the performance of VR is the computer. For my test, I used the f
 * GPU: Asus ROG STRIX-GTX1080-A8G-GAMING
 * RAM: 32GB (4 x 8)  3000mhz Corsair CMW16GX4M2C3000C15W
 * MOBO: Asus ROG Strix X299-E Gaming
+
 The system is water-cooled by an NZXT Kraken X62 bu tall overclocking settings are turned back to factory defaults for the tests. 
 ## Comparing 
 
