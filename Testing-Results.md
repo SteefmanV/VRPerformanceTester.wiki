@@ -44,7 +44,7 @@ The system is water-cooled by an NZXT Kraken X62 but all overclocking settings a
 ## Comparing
 _Abreviations used: k = thousand / 1000, M = Million / 1.000.000_
 
-In total 130 different setups have been tested. The tests can be separated into 3 categories: test with 10k tris/mesh, 10k tris/mesh and 100k tris/mesh. In each category, we first start testing with a low number of total triangles and keep scaling up the amount until the FPS is dropped drastically. 
+In total 130 different setups have been tested. The tests can be separated into 3 categories: test with 1k tris/mesh, 10k tris/mesh and 100k tris/mesh. In each category, we first start testing with a low number of total triangles and keep scaling up the amount until the FPS is dropped drastically. 
 
 ### Test results in 3 categories 
 ![Test results 3 setups](https://user-images.githubusercontent.com/53154762/79422975-191bfd80-7fbe-11ea-8336-4c6827fb39c8.PNG)
