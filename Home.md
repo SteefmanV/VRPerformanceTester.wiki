@@ -9,13 +9,16 @@ The two biggest performance reducers of VR are:
 * The number of triangles in a scene
 
 ## Performing the tests
-To make the testing a lot easier and to get more reliable results the testing is automated. In the project is a Test Runner with a queue that runs multiple tests in a sequence and exports the test results to Excel sheets ([read more about the automated test process](https://github.com/SteefmanV/VRPerformanceTester/blob/master/README.md)). 
+To make the testing a lot easier and to get more reliable results the testing is automated. Inside the project, there's a Test Runner with a queue that runs multiple tests in a sequence and exports the test results to Excel sheets ([read more about the automated test process](https://github.com/SteefmanV/VRPerformanceTester/blob/master/README.md)). 
+
+The headset that's being used in the tests is the [Oculus Rift](https://www.oculus.com/rift/).
+
 
 For the test, the following setup is used:
-* CPU: Intel Core i7-7820X
-* GPU: Asus ROG STRIX-GTX1080-A8G-GAMING
-* RAM: 32GB (4 x 8)  3000mhz Corsair CMW16GX4M2C3000C15W
-* MOBO: Asus ROG Strix X299-E Gaming
+* CPU: [Intel Core i7-7820X](https://tweakers.net/pricewatch/822363/intel-core-i7-7820x-boxed.html)
+* GPU: [Asus ROG STRIX-GTX1080-A8G-GAMING](https://tweakers.net/pricewatch/564833/asus-rog-strix-gtx1080-a8g-gaming.html)
+* RAM: [32GB (4 x 8)  3000mhz Corsair](https://tweakers.net/pricewatch/1183775/corsair-vengeance-rgb-pro-cmw16gx4m2c3000c15w.html)
+* MOBO: [Asus ROG Strix X299-E Gaming](https://tweakers.net/pricewatch/851849/asus-rog-strix-x299-e-gaming.html)
 
 The system is water-cooled by an NZXT Kraken X62 but all overclocking settings are turned off to factory defaults for the tests. 
 
