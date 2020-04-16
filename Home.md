@@ -1,6 +1,9 @@
 # Virtual Reality Performance 
 ## Description
 
+Virtual Reality has been upcoming for the last few years and a lot of different VR-headsets have been released like the Oculus Rift, HTC Vive and the PlayStation VR. In the headset, there are 2 displays, one for each eye. This means that every object is rendered twice. To get a smoothly running game a lot of optimization is required. The oculus rift display refreshes at 90 frames per second. The high refresh rate is needed to prevent users from getting motion-sick (Eassa Kidwell, 27 April 2018). 
+
+
 A big factor in the performance of VR is the computer. For my test, I used the following setup:
 * CPU: Intel Core i7-7820X
 * GPU: Asus ROG STRIX-GTX1080-A8G-GAMING
@@ -11,7 +14,16 @@ The system is water-cooled by an NZXT Kraken X62 bu tall overclocking settings a
 
 **Evaluation Proposal:** Compare in VR (Oculus Rift) the game performance of different objects and scene setups. 
 
-**Relevance:**
-* Frontiers in Psychology (6 November 2018). From:
+**Relevance:" With VR, every frame must be typically drawn twice, once for each eye. That typically means that every draw call is issued twice, every mesh is drawn twice, and every texture is bound twice. There is also a small amount of overhead that is required to apply distortion and TimeWarp to the final output frame (approximately 2 ms per frame). Since the Rift refreshes frames at 90 Hz, it can be challenging to hit the frame rate consistently (Oculus Developers, n.d)
+
+* Oculus Developers - Guidelines for VR Performance Optimization
+https://developer.oculus.com/documentation/native/pc/dg-performance-guidelines/
+* Eassa Kidwell (27 April 2018) - How to avoid motion sickness caused by VR headsets while gaming. Retrieved from
+https://www.windowscentral.com/how-avoid-motion-sickness-caused-by-vr-headsets-while-gaming
+* Frontiers in Psychology (6 November 2018). Retrieved from:
 https://doi.org/10.3389/fpsyg.2018.02086
+* Unity 3D - Olly’s seven stages of optimizations for mobile VR. Retrieved from
+https://unity3d.com/how-to/optimize-mobile-VR-games
+
+
 ## Comparing 
