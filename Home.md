@@ -1,6 +1,6 @@
 # Virtual Reality Performance 
 
-
+![Test with 10.000 spheres (1k tris each)](![TestBalls](https://user-images.githubusercontent.com/53154762/79421708-a90c7800-7fbb-11ea-9dc7-d414d2f4754d.PNG))
 
 ## Description
 
