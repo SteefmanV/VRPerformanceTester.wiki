@@ -1,7 +1,7 @@
 # Virtual Reality Performance 
 
-![Test with 10.000 spheres (1k tris each)](![TestBalls](https://user-images.githubusercontent.com/53154762/79421708-a90c7800-7fbb-11ea-9dc7-d414d2f4754d.PNG))
 
+![Test with 10.000 spheres, 1000 triangles per sphere (10M tris total))](https://user-images.githubusercontent.com/53154762/79421708-a90c7800-7fbb-11ea-9dc7-d414d2f4754d.PNG)
 ## Description
 
 Virtual Reality has been upcoming for the last few years and a lot of different VR-headsets have been released like the Oculus Rift, HTC Vive and the PlayStation VR. A VR-headset contains two displays, one for each eye. This means that every object is rendered twice. To get a smoothly running game a lot of optimization is required.
