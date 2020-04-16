@@ -56,11 +56,12 @@ This synchronization is done one purpose, it makes the VR-experience more bearab
 
 ### Graph zoomed in
 ![Test result 3 setups zoomed in](https://user-images.githubusercontent.com/53154762/79425766-79ad3980-7fc2-11ea-9134-eb51736d7685.png)
-The graph above is the same graph as the first one but zoomed in. The breakpoints where the FPS goes down is more clear on this graph. 
+The graph above is the same graph as the first one but zoomed in. The breakpoints where the average FPS drop to 45 is more clear on this graph. 
 
 ### FPS Breakpoints
 ![FPS-BreakPointChartWithLabels](https://user-images.githubusercontent.com/53154762/79431566-e9bfbd80-7fca-11ea-96b2-53b5c44d5660.png)
 This chart shows at what points the average FPS drops below 90 and 45. The 1k tris/mesh category drops below 90fps at 4M tris but it has a lot of objects. The 100k tris/mesh category drops below 90 at 16M but only has 160 objects. 
+
 To get the most FPS in a scene it's important to find a balance between the numbers of objects and the number of triangles per object. More objects = more draw calls and that's CPU heavy. More triangles are more GPU heavy. 
 
 
