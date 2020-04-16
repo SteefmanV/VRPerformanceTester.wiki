@@ -6,6 +6,7 @@
 
 Virtual Reality has been upcoming for the last few years and a lot of different VR-headsets have been released like the Oculus Rift, HTC Vive and the PlayStation VR. A VR-headset contains two displays, one for each eye. This means that every object is rendered twice. To get a smoothly running game a lot of optimization is required.
  The oculus rift display refreshes at 90 frames per second (FPS). The high refresh rate is needed to prevent users from getting motion-sick (Eassa Kidwell, 27 April 2018). 
+With VR, every frame must be typically drawn twice, once for each eye. That typically means that every draw call is issued twice, every mesh is drawn twice, and every texture is bound twice. There is also a small amount of overhead that is required to apply distortion and TimeWarp to the final output frame (approximately 2 ms per frame). Since the Rift refreshes frames at 90 Hz, it can be challenging to hit the frame rate consistently (Oculus Developers, n.d)
 
 The two biggest performance reducers of VR are:
 * The number of draw calls
@@ -14,8 +15,6 @@ The two biggest performance reducers of VR are:
 The implementation of the Oculus integration is done by [this tutorial](https://developer.oculus.com/documentation/unity/unity-import/) and the implementation of SteamVR by [the documentation](https://valvesoftware.github.io/steamvr_unity_plugin/articles/intro.html)
 
 **Evaluation Proposal:** Compare in VR (Oculus Rift) the game performance of different objects and scene setups. 
-
-**Relevance:** With VR, every frame must be typically drawn twice, once for each eye. That typically means that every draw call is issued twice, every mesh is drawn twice, and every texture is bound twice. There is also a small amount of overhead that is required to apply distortion and TimeWarp to the final output frame (approximately 2 ms per frame). Since the Rift refreshes frames at 90 Hz, it can be challenging to hit the frame rate consistently (Oculus Developers, n.d)
 
 * Oculus Developers - Guidelines for VR Performance Optimization
 https://developer.oculus.com/documentation/native/pc/dg-performance-guidelines/
