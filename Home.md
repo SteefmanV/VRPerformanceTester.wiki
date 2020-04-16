@@ -1,16 +1,23 @@
 # Virtual Reality Performance 
 ## Description
 
-Virtual Reality has been upcoming for the last few years and a lot of different VR-headsets have been released like the Oculus Rift, HTC Vive and the PlayStation VR. A VR-headset contains of two displays, one for each eye. This means that every object is rendered twice. To get a smoothly running game a lot of optimization is required. The oculus rift display refreshes at 90 frames per second. The high refresh rate is needed to prevent users from getting motion-sick (Eassa Kidwell, 27 April 2018). 
+Virtual Reality has been upcoming for the last few years and a lot of different VR-headsets have been released like the Oculus Rift, HTC Vive and the PlayStation VR. A VR-headset contains two displays, one for each eye. This means that every object is rendered twice. To get a smoothly running game a lot of optimization is required.
+ The oculus rift display refreshes at 90 frames per second. The high refresh rate is needed to prevent users from getting motion-sick (Eassa Kidwell, 27 April 2018). 
 
+The two biggest performance reducers of VR are:
+* The number of draw calls
+* The number of triangles in a scene
 
-A big factor in the performance of VR is the computer. For my test, I used the following setup:
+## Performing the tests
+To make the testing a lot easier and to get more reliable results the testing is automated. In the project is a Test Runner with a queue that runs multiple tests in a sequence and exports the test results to Excel sheets ([read more about the automated test process](https://github.com/SteefmanV/VRPerformanceTester/blob/master/README.md)). 
+
+For the test, the following setup is used:
 * CPU: Intel Core i7-7820X
 * GPU: Asus ROG STRIX-GTX1080-A8G-GAMING
 * RAM: 32GB (4 x 8)  3000mhz Corsair CMW16GX4M2C3000C15W
 * MOBO: Asus ROG Strix X299-E Gaming
 
-The system is water-cooled by an NZXT Kraken X62 bu tall overclocking settings are turned back to factory defaults for the tests. 
+The system is water-cooled by an NZXT Kraken X62 but all overclocking settings are turned off to factory defaults for the tests. 
 
 **Evaluation Proposal:** Compare in VR (Oculus Rift) the game performance of different objects and scene setups. 
 
