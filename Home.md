@@ -1,4 +1,7 @@
 # Virtual Reality Performance 
+
+
+
 ## Description
 
 Virtual Reality has been upcoming for the last few years and a lot of different VR-headsets have been released like the Oculus Rift, HTC Vive and the PlayStation VR. A VR-headset contains two displays, one for each eye. This means that every object is rendered twice. To get a smoothly running game a lot of optimization is required.
