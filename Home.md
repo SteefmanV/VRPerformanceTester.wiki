@@ -10,6 +10,19 @@ The two biggest performance reducers of VR are:
 
 The implementation of the Oculus integration is done by [this tutorial](https://developer.oculus.com/documentation/unity/unity-import/) and the implementation of SteamVR by [the documentation](https://valvesoftware.github.io/steamvr_unity_plugin/articles/intro.html)
 
+**Evaluation Proposal:** Compare in VR (Oculus Rift) the game performance of different objects and scene setups. 
+
+**Relevance:" With VR, every frame must be typically drawn twice, once for each eye. That typically means that every draw call is issued twice, every mesh is drawn twice, and every texture is bound twice. There is also a small amount of overhead that is required to apply distortion and TimeWarp to the final output frame (approximately 2 ms per frame). Since the Rift refreshes frames at 90 Hz, it can be challenging to hit the frame rate consistently (Oculus Developers, n.d)
+
+* Oculus Developers - Guidelines for VR Performance Optimization
+https://developer.oculus.com/documentation/native/pc/dg-performance-guidelines/
+* Eassa Kidwell (27 April 2018) - How to avoid motion sickness caused by VR headsets while gaming. Retrieved from
+https://www.windowscentral.com/how-avoid-motion-sickness-caused-by-vr-headsets-while-gaming
+* Frontiers in Psychology (6 November 2018). Retrieved from:
+https://doi.org/10.3389/fpsyg.2018.02086
+* Unity 3D - Olly’s seven stages of optimizations for mobile VR. Retrieved from
+https://unity3d.com/how-to/optimize-mobile-VR-games
+
 ## Performing the tests
 To make the testing a lot easier and to get more reliable results the testing is automated. Inside the project, there's a Test Runner with a queue that runs multiple tests in a sequence and exports the test results to Excel sheets ([read more about the automated test process](https://github.com/SteefmanV/VRPerformanceTester/blob/master/README.md)). 
 
@@ -23,19 +36,6 @@ For the test, the following setup is used:
 * MOBO: [Asus ROG Strix X299-E Gaming](https://tweakers.net/pricewatch/851849/asus-rog-strix-x299-e-gaming.html)
 
 The system is water-cooled by an NZXT Kraken X62 but all overclocking settings are turned off to factory defaults for the tests. 
-
-**Evaluation Proposal:** Compare in VR (Oculus Rift) the game performance of different objects and scene setups. 
-
-**Relevance:" With VR, every frame must be typically drawn twice, once for each eye. That typically means that every draw call is issued twice, every mesh is drawn twice, and every texture is bound twice. There is also a small amount of overhead that is required to apply distortion and TimeWarp to the final output frame (approximately 2 ms per frame). Since the Rift refreshes frames at 90 Hz, it can be challenging to hit the frame rate consistently (Oculus Developers, n.d)
-
-* Oculus Developers - Guidelines for VR Performance Optimization
-https://developer.oculus.com/documentation/native/pc/dg-performance-guidelines/
-* Eassa Kidwell (27 April 2018) - How to avoid motion sickness caused by VR headsets while gaming. Retrieved from
-https://www.windowscentral.com/how-avoid-motion-sickness-caused-by-vr-headsets-while-gaming
-* Frontiers in Psychology (6 November 2018). Retrieved from:
-https://doi.org/10.3389/fpsyg.2018.02086
-* Unity 3D - Olly’s seven stages of optimizations for mobile VR. Retrieved from
-https://unity3d.com/how-to/optimize-mobile-VR-games
 
 
 ## Comparing 
