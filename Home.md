@@ -42,3 +42,4 @@ The system is water-cooled by an NZXT Kraken X62 but all overclocking settings a
 
 
 ## Comparing 
+![Test results 3 setups](https://user-images.githubusercontent.com/53154762/79422843-e07c2400-7fbd-11ea-8e9d-194c3d26d95a.PNG)
