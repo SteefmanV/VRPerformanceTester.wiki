@@ -8,8 +8,10 @@ A big factor in the performance of VR is the computer. For my test, I used the f
 * MOBO: Asus ROG Strix X299-E Gaming
 
 The system is water-cooled by an NZXT Kraken X62 bu tall overclocking settings are turned back to factory defaults for the tests. 
-## Comparing 
 
 **Evaluation Proposal:** Compare in VR (Oculus Rift) the game performance of different objects and scene setups. 
 
 **Relevance:**
+* Frontiers in Psychology (6 November 2018). From:
+https://www.frontiersin.org/articles/10.3389/fpsyg.2018.02086/full?fbclid=IwAR35XFsBW0V7oe5NVb7Oq_3nJl4xvWd3zijbNUNXXPMQNcSz6AxV7oj4KP0
+## Comparing 
