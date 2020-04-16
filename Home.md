@@ -12,7 +12,7 @@ The implementation of the Oculus integration is done by [this tutorial](https://
 
 **Evaluation Proposal:** Compare in VR (Oculus Rift) the game performance of different objects and scene setups. 
 
-**Relevance:" With VR, every frame must be typically drawn twice, once for each eye. That typically means that every draw call is issued twice, every mesh is drawn twice, and every texture is bound twice. There is also a small amount of overhead that is required to apply distortion and TimeWarp to the final output frame (approximately 2 ms per frame). Since the Rift refreshes frames at 90 Hz, it can be challenging to hit the frame rate consistently (Oculus Developers, n.d)
+**Relevance:** With VR, every frame must be typically drawn twice, once for each eye. That typically means that every draw call is issued twice, every mesh is drawn twice, and every texture is bound twice. There is also a small amount of overhead that is required to apply distortion and TimeWarp to the final output frame (approximately 2 ms per frame). Since the Rift refreshes frames at 90 Hz, it can be challenging to hit the frame rate consistently (Oculus Developers, n.d)
 
 * Oculus Developers - Guidelines for VR Performance Optimization
 https://developer.oculus.com/documentation/native/pc/dg-performance-guidelines/
