@@ -41,5 +41,11 @@ For the test, the following setup is used:
 The system is water-cooled by an NZXT Kraken X62 but all overclocking settings are turned off to factory defaults for the tests. 
 
 
-## Comparing 
-![Test results 3 setups](https://user-images.githubusercontent.com/53154762/79422843-e07c2400-7fbd-11ea-8e9d-194c3d26d95a.PNG)
+## Comparing
+![Test results 3 setups](https://user-images.githubusercontent.com/53154762/79422975-191bfd80-7fbe-11ea-8336-4c6827fb39c8.PNG)
+
+![All test results in a table](https://user-images.githubusercontent.com/53154762/79424314-3d78d980-7fc0-11ea-929f-8253b8e5df44.PNG)
+The image above shows all the results but displayed in a table. 
+
+![Test result 3 setups zoomed in](https://user-images.githubusercontent.com/53154762/79423753-6fd60700-7fbf-11ea-9143-317327eb6a24.png)
+
